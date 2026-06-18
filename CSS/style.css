@@ -1,0 +1,42 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    justify-content: center;
+}
+
+header {
+    text-align: center;
+    margin-top: 1.8rem;
+    margin-bottom: 1.5rem;
+    line-height: 1.6;
+    border: 2px solid black;
+    margin: 1vw 20vw;
+    padding: 1rem;
+    background-color: #0A0909;
+    color: white;
+}
+
+.card-principal {
+    width: 60vw;
+    margin: 10vw 20vw;
+    padding: 1.8rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid black;
+    background-color: #E3D7D5;
+}
+
+.card-principal img {
+    width: 40%;
+    height: auto;
+    border-radius: 20px;
+    object-fit: contain;
+    margin-right: 50%;
+}
