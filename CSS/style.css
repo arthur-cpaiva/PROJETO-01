@@ -12,11 +12,9 @@ body {
 
 header {
     text-align: center;
-    margin-top: 1.8rem;
     margin-bottom: 1.3rem;
     line-height: 1.6;
     border: 2px solid black;
-    margin: 1vw 20vw;
     padding: 1rem;
     background-color: #0A0909;
     color: white;
@@ -25,7 +23,7 @@ header {
 }
 
 .card-principal {
-    width: 50vw;
+    width: 60%;
     margin: auto;
     padding: 1.8rem;
     display: flex;
@@ -37,22 +35,53 @@ header {
 }
 
 .card-principal img {
-    width: 60%;
+    width: 50%;
     height: auto;
     border-radius: 20px;
     object-fit: contain;
-    margin-right: 50%;
+    margin-right: 10%;
     border: 2px solid black;
 }
 
-.card-aplicativo {
+.card-secundario {
     margin-right: 10%;
     padding: 50px;
     justify-content: center;
-    border: 1px solid black;
+    border: 2px solid black;
+
 }
 
-.card-aplicativo h2 {
-    margin-bottom: 20px;
+.card-secundario h2 {
+    margin-bottom: 10px;
 
+}
+
+.btn-area{
+    display: flex;
+    gap: 10px;
+}
+
+button {
+    display:flex;
+    margin-top: 15px;
+    padding: 10px;
+    border-radius: 12px;
+    background-color: blue;
+    font-size: 1.0em;
+    font-weight: bold;
+    color: white;
+    
+}
+
+#moeda1 {
+    text-align: center;
+}
+
+footer {
+    background-color: #0A0909;
+    color: white;
+    border: 2px solid yellow;
+    margin-top: 12%;
+    padding: 10px;
+    font-weight: 600;
 }

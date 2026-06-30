@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Projeto 01</title>
     <link rel="stylesheet" href="./CSS/style.css">
-    <script src="./JS/main.js"></script>
+    <script src="./JS/main.js" defer></script>
 </head>
 
 <body>
@@ -22,21 +22,29 @@
                 <img src="./Imagem/close-up-dogecoins (1).jpg" alt="Pessoa com uma moeda na mão">
             </div>
 
-            <div class="card-aplicativo">
+            <div class="card-secundario">
                 <h2>Faça a conversão aqui:</h2>
                 <form action="#" class="box">
-                    <input type="text" id="moeda1" placeholder="Digite o valor">
+                    <input type="text" id="moeda" placeholder="Digite o valor">
                     <p>=</p>
-                    <input type="text" id="moeda2">
-                    <button id="btnCalcular">Calcular</button>
+                    <input type="text" id="resultado" placeholder="Resultado">
+                    <div class="btn-area">
+                        <button type="button" id="btnDolar">Dólar</button>
+                        <button type="button" id="btnLibra">Libra</button>
+                        <button type="button" id="btnEuro">Euro</button>
+                        <button type="button" id="btnLimpar">Limpar</button>
+                    </div>
                 </form>
             </div>
         </div>
     </main>
 
-    <footer>
-        <p>Arthur Paiva &copy; Todos os direitos reservados.</p>
-    </footer>
+
+
 </body>
+
+<footer>
+    Arthur Paiva &copy; Todos os direitos reservados.
+</footer>
 
 </html>
